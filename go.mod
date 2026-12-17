@@ -10,10 +10,10 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	k8s.io/apimachinery v0.0.0-20261217013822-74a8e709ce06
-	k8s.io/apiserver v0.0.0-20261217021551-497f6e108794
+	k8s.io/apiserver v0.0.0-20261217180830-68f59f701fe8
 	k8s.io/client-go v0.0.0-20261217014906-077f30143b2f
 	k8s.io/code-generator v0.0.0-20261216220216-b142de6dbea1
-	k8s.io/component-base v0.0.0-20261217020327-63d4ebba3d6f
+	k8s.io/component-base v0.0.0-20261217175546-91af33a21da2
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/randfill v1.0.0
@@ -92,7 +92,7 @@ require (
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
-	google.golang.org/grpc v1.85.0 // indirect
+	google.golang.org/grpc v1.85.1 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
@@ -100,7 +100,7 @@ require (
 	k8s.io/api v0.0.0-20261217014301-af44b6c1cbfe // indirect
 	k8s.io/gengo/v2 v2.0.0-20260408192533-25e2208e0dc3 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
-	k8s.io/kms v0.0.0-20261216221006-6f85075325f1 // indirect
+	k8s.io/kms v0.0.0-20261217180018-1cefcfe3b392 // indirect
 	k8s.io/streaming v0.0.0-20261216213504-7654555488d6 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.37.3 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
